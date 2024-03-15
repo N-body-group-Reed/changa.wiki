@@ -17,13 +17,13 @@ This file contains timing information for each step of a ChaNGa simulation. Each
 Here's a breakdown of the columns:
 
 
-Rung: The rung number. Particles in \underline{higher} rungs are evolved with \underline{smaller time steps}.
+**Rung**: The rung number. Particles in \underline{higher} rungs are evolved with \underline{smaller time steps}.
 
 
 annotation: rungs with higher numbers versus ``higher rungs''.
 
 
-Count: The number of particles in this rung.
+**Count**: The number of particles in this rung.
 
 Grav: The time spent calculating gravitational forces for particles in this rung.
 
